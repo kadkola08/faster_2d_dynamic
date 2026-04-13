@@ -1,0 +1,9 @@
+numpy
+matplotlib
+opencv-python
+gurobipy
+scipy
+pycddlib
+pyny3d
+casadi>=3.6.0
+pydecomp @ git+https://github.com/jonarriza96/pydecomp.git
